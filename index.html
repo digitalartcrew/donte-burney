@@ -2462,7 +2462,11 @@
            dead or invented link.
        ══════════════════════════════════════════════════════════ */
     var SITE_CONFIG = {
-      googleCalendarBookingUrl: 'https://calendar.app.google/AJPNenHyahdbzJTR6',
+      // Full schedule URL (not the calendar.app.google short link) — the short
+      // form sends X-Frame-Options: SAMEORIGIN, which blocks the embed below.
+      // Omit the /u/0/ path segment: it is account-index specific and Google
+      // redirects it away anyway.
+      googleCalendarBookingUrl: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ0oMLBMKTN8j-xaa6pOfpxu0Uen7u2EKHCl_k-Ts2KYbs-DoAb8ruzflZz_NK7uD_gRjzjGTSP1',
       businessEmail: 'admin@aimylife.org',
       consultationPrice: '$150'
     };
